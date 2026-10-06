@@ -1,0 +1,14 @@
+﻿# Configurações locais e credenciais
+.env
+.env.*
+!.env.example
+
+# Backup completo do NiFi: manter local
+/configuracoes/draco/
+
+# Arquivos temporários
+*.log
+*.tmp
+~$*
+.DS_Store
+Thumbs.db

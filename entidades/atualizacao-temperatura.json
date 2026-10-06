@@ -1,0 +1,13 @@
+{
+  "temperature": {
+    "type": "Property",
+    "value": 30,
+    "unitCode": "CEL"
+  },
+  "@context": [
+    "https://uri.etsi.org/ngsi-ld/v1/ngsi-ld-core-context.jsonld",
+    {
+      "temperature": "https://example.org/iot/temperature"
+    }
+  ]
+}
