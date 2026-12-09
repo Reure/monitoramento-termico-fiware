@@ -1,14 +1,13 @@
-﻿# Configurações locais e credenciais
 .env
 .env.*
-!.env.example
-
-# Backup completo do NiFi: manter local
-/configuracoes/draco/
-
-# Arquivos temporários
+!/.env.example
+.sessao*
 *.log
-*.tmp
-~$*
-.DS_Store
-Thumbs.db
+*.zip
+*.bak
+__pycache__/
+*.py[cod]
+modelos/
+historico/
+instantaneos/
+evidencias*/

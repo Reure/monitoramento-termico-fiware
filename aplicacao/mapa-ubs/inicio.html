@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Monitoramento de UBS | Natal</title>
+  <link rel="stylesheet" href="/bibliotecas/leaflet.css">
+  <link rel="stylesheet" href="/mapa.css">
+  <script src="/bibliotecas/leaflet.js" defer></script>
+  <script src="/mapa.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <p class="origem">Demonstração acadêmica · Dados simulados</p>
+        <h1>Monitoramento de UBS <span>Natal / RN</span></h1>
+      </div>
+      <button id="atualizar" type="button" hidden>Atualizar dados</button>
+    </header>
+    <form id="acesso">
+      <h2>Acesse as unidades de saúde</h2>
+      <label for="token">Token do mapa</label>
+      <input type="password" id="token" required autocomplete="off">
+      <button id="entrar" type="submit">Acessar mapa</button>
+    </form>
+    <p id="estado" role="status"></p>
+    <div class="painel" id="painel" hidden>
+      <section aria-labelledby="titulo-mapa">
+        <h2 id="titulo-mapa">Unidades no território</h2>
+        <div class="controles">
+          <label class="sr-only" for="base-mapa">Visualização do mapa</label>
+          <select id="base-mapa"><option value="ruas">Mapa de ruas</option><option value="grade">Grade offline</option></select>
+          <button id="ampliar" type="button" aria-label="Aproximar a UBS selecionada">+</button>
+          <button id="reduzir" type="button" aria-label="Afastar a UBS selecionada">−</button>
+          <button id="enquadrar" type="button">Ver todas</button>
+        </div>
+        <div id="mapa-ruas" aria-label="Mapa de ruas de Natal e unidades de saúde"></div>
+        <div id="mapa" aria-label="Mapa de coordenadas das UBS, com norte para cima">
+          <span class="norte" aria-hidden="true">↑ N</span>
+          <div id="pontos"></div>
+        </div>
+        <p class="nota" id="legenda">Grade de latitude e longitude · Norte para cima</p>
+      </section>
+      <section class="dados-unidade" aria-label="Dados da unidade selecionada">
+        <label for="unidade">Unidade de saúde</label>
+        <select id="unidade"></select>
+        <div id="detalhes" aria-live="polite"></div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,282 @@
+[
+  {
+    "id": "UBS_ALECRIM",
+    "type": "UBS",
+    "nome": "UBS Alecrim",
+    "municipio": "Natal",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -35.2151367,
+        -5.7938763
+      ]
+    },
+    "dadosSimulados": true
+  },
+  {
+    "id": "UBS_CANDELARIA",
+    "type": "UBS",
+    "nome": "UBS Candelária",
+    "municipio": "Natal",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -35.2211954,
+        -5.8358177
+      ]
+    },
+    "dadosSimulados": true
+  },
+  {
+    "id": "UBS_SATELITE",
+    "type": "UBS",
+    "nome": "UBS Satélite",
+    "municipio": "Natal",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -35.223846,
+        -5.8687086
+      ]
+    },
+    "dadosSimulados": true
+  },
+  {
+    "id": "UBS_ROSANGELA_LIMA",
+    "type": "UBS",
+    "nome": "UBS Rosângela Lima",
+    "municipio": "Natal",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -35.2535829,
+        -5.8584019
+      ]
+    },
+    "dadosSimulados": true
+  },
+  {
+    "id": "UBS_NOVA_DESCOBERTA",
+    "type": "UBS",
+    "nome": "UBS Nova Descoberta",
+    "municipio": "Natal",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -35.2036225,
+        -5.8255675
+      ]
+    },
+    "dadosSimulados": true
+  },
+  {
+    "id": "UBS_PIRANGI",
+    "type": "UBS",
+    "nome": "UBS Pirangi",
+    "municipio": "Natal",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -35.2079402,
+        -5.8702355
+      ]
+    },
+    "dadosSimulados": true
+  },
+  {
+    "id": "UBS_JIQUI",
+    "type": "UBS",
+    "nome": "UBS Jiqui",
+    "municipio": "Natal",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -35.2086857,
+        -5.8653621
+      ]
+    },
+    "dadosSimulados": true
+  },
+  {
+    "id": "UBS_PITIMBU",
+    "type": "UBS",
+    "nome": "UBS Pitimbu",
+    "municipio": "Natal",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -35.2418483,
+        -5.8582199
+      ]
+    },
+    "dadosSimulados": true
+  },
+  {
+    "id": "UBS_MIRASSOL",
+    "type": "UBS",
+    "nome": "UBS Mirassol",
+    "municipio": "Natal",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -35.2041978,
+        -5.8429794
+      ]
+    },
+    "dadosSimulados": true
+  },
+  {
+    "id": "UBS_BELA_VISTA",
+    "type": "UBS",
+    "nome": "UBS Bela Vista",
+    "municipio": "Natal",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -35.2613061,
+        -5.7702525
+      ]
+    },
+    "dadosSimulados": true
+  },
+  {
+    "id": "UBS_NOVA_ALIANCA",
+    "type": "UBS",
+    "nome": "UBS Nova Aliança",
+    "municipio": "Natal",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -35.2705846,
+        -5.7488222
+      ]
+    },
+    "dadosSimulados": true
+  },
+  {
+    "id": "UBS_PEDRA_DO_SINO",
+    "type": "UBS",
+    "nome": "UBS Pedra do Sino",
+    "municipio": "Natal",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -35.2499225,
+        -5.7526727
+      ]
+    },
+    "dadosSimulados": true
+  },
+  {
+    "id": "UBS_JARDIM_PROGRESSO",
+    "type": "UBS",
+    "nome": "UBS Jardim Progresso",
+    "municipio": "Natal",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -35.280109,
+        -5.732611
+      ]
+    },
+    "dadosSimulados": true
+  },
+  {
+    "id": "UBS_PAJUCARA",
+    "type": "UBS",
+    "nome": "UBS Pajuçara",
+    "municipio": "Natal",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -35.2471168,
+        -5.7289657
+      ]
+    },
+    "dadosSimulados": true
+  },
+  {
+    "id": "UBS_NOVA_NATAL",
+    "type": "UBS",
+    "nome": "UBS Nova Natal",
+    "municipio": "Natal",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -35.260788,
+        -5.730115
+      ]
+    },
+    "dadosSimulados": true
+  },
+  {
+    "id": "UBS_BAIRRO_NORDESTE",
+    "type": "UBS",
+    "nome": "UBS Bairro Nordeste",
+    "municipio": "Natal",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -35.242265,
+        -5.7966761
+      ]
+    },
+    "dadosSimulados": true
+  },
+  {
+    "id": "UBS_CAPIM_MACIO",
+    "type": "UBS",
+    "nome": "USF Ponta Negra",
+    "municipio": "Natal",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -35.1725994,
+        -5.8843777
+      ]
+    },
+    "dadosSimulados": true
+  },
+  {
+    "id": "UBS_LAGOA_NOVA",
+    "type": "UBS",
+    "nome": "UBS Esperança",
+    "municipio": "Natal",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -35.2356322,
+        -5.8259642
+      ]
+    },
+    "dadosSimulados": true
+  },
+  {
+    "id": "UBS_TIROL",
+    "type": "UBS",
+    "nome": "UBS São João",
+    "municipio": "Natal",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -35.2038507,
+        -5.801434
+      ]
+    },
+    "dadosSimulados": true
+  },
+  {
+    "id": "UBS_CIDADE_NOVA",
+    "type": "UBS",
+    "nome": "UBS Cidade Nova",
+    "municipio": "Natal",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -35.2445766,
+        -5.8345655
+      ]
+    },
+    "dadosSimulados": true
+  }
+]

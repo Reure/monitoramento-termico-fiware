@@ -1,0 +1,10 @@
+name: Validação offline
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  contratos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash executar.sh testar

@@ -1,0 +1,37 @@
+services:
+  mongo-db:
+    ports: !reset []
+  orion-ld:
+    ports: !reset []
+  postgres:
+    ports: !reset []
+  draco:
+    ports: !reset []
+  iot-agent:
+    ports: !reset []
+  grafana:
+    ports: !reset []
+  gateway-ubs:
+    image: nginx:alpine
+    environment:
+      IOT_TOKEN_GATEWAY: ${IOT_TOKEN_GATEWAY:?Gere o token local conforme README.md}
+      NGINX_ENVSUBST_FILTER: ^IOT_TOKEN_GATEWAY$
+    command:
+      - /bin/sh
+      - -ec
+      - |
+        if ! printf '%s\n' "$$IOT_TOKEN_GATEWAY" | grep -Eq '^[0-9a-f]{64}$$' || [ "$${#IOT_TOKEN_GATEWAY}" -ne 64 ]; then
+          printf '%s\n' 'IOT_TOKEN_GATEWAY precisa conter 64 caracteres hexadecimais minúsculos.' >&2
+          exit 1
+        fi
+        exec /docker-entrypoint.sh nginx -g 'daemon off;'
+    entrypoint: []
+    ports:
+      - "127.0.0.1:${IOT_PORTA_GATEWAY:-53102}:8080"
+    volumes:
+      - ./configuracoes/acesso-ubs.conf.template:/etc/nginx/templates/default.conf.template:ro
+    depends_on:
+      - orion-ld
+      - context-server
+    networks:
+      - fiware-net
