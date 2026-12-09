@@ -105,6 +105,13 @@ def main(out):
     statuses[SUB] = code
     _, body = request(ORION + "/subscriptions/" + SUB, LD)
     actual = json.loads(body)
+    if actual.get("isActive") is not True or actual.get("status") != "active":
+        raise RuntimeError(
+            f"Assinatura {SUB} sem estado ativo confirmado no Orion-LD "
+            f"(isActive={actual.get('isActive')!r}, status={actual.get('status')!r}). "
+            "Reative a assinatura no tenant monitoramento via PATCH com isActive=true, "
+            "confirme status=active e rode novamente bash executar.sh iniciar."
+        )
     assert actual["entities"] == [{"type": VOCAB + "Refrigerador"}] or actual["entities"] == subscription["entities"], actual
     assert actual["notification"]["endpoint"] == subscription["notification"]["endpoint"], actual
     assert actual["notification"]["attributes"] in [["temperature"], [VOCAB + "temperature"]], actual
