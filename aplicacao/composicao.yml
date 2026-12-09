@@ -1,0 +1,173 @@
+services:
+
+  # ============================================================
+  # MONGODB
+  # Banco utilizado pelo Orion-LD
+  # ============================================================
+  mongo-db:
+    image: mongo@sha256:4be76f674fc4b27859816811b8baa3c51830eb1dbf4ca81a51e26b79edd662ef
+    hostname: mongo-db
+    restart: "no"
+    ports:
+      - "127.0.0.1:57017:27017"
+    volumes:
+      - mongo-data:/data/db
+    networks:
+      - fiware-net
+
+
+  # ============================================================
+  # ORION-LD
+  # Core Context Management / Context Broker
+  # ============================================================
+  orion-ld:
+    image: fiware/orion-ld@sha256:ee3eec931379eac582a55acd04021183fe9ee700f2ecbd995d817c08971018cb
+    hostname: orion-ld
+    restart: "no"
+
+    depends_on:
+      - mongo-db
+
+    ports:
+      - "127.0.0.1:${IOT_PORTA_ORION:-41026}:1026"
+
+    command:
+      - "-dbhost"
+      - "mongo-db"
+      - "-logLevel"
+      - "INFO"
+
+    networks:
+      - fiware-net
+
+
+  # ============================================================
+  # POSTGRESQL
+  # Banco utilizado para persistência do Draco
+  # ============================================================
+  postgres:
+    image: postgres@sha256:f7d23353e1b15400d22ebe31189f4d314b87a4c129cc400c8c2d8d4ca127bf81
+    restart: "no"
+
+    environment:
+      POSTGRES_USER: draco_user
+      POSTGRES_PASSWORD: ${IOT_POSTGRES_SENHA:?Execute bash executar.sh configurar}
+      POSTGRES_DB: fiware_data
+
+    ports:
+      - "127.0.0.1:45432:5432"
+
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+    networks:
+      - fiware-net
+
+
+  # ============================================================
+  # DRACO
+  # Persistência de eventos
+  # ============================================================
+  draco:
+    image: fiware/draco@sha256:3aea952af24c4db9c9586c2e0d82031be7ec453c26e25e38e2ca6eea9c279a48
+    hostname: draco
+    restart: "no"
+
+    ports:
+      - "127.0.0.1:${IOT_PORTA_DRACO:-49090}:9090"
+
+    environment:
+      NIFI_WEB_HTTP_PORT: 9090
+
+    depends_on:
+      - postgres
+      - orion-ld
+
+    volumes:
+      - draco-conf:/opt/nifi/nifi-current/conf
+      - draco-content:/opt/nifi/nifi-current/content_repository
+      - draco-database:/opt/nifi/nifi-current/database_repository
+      - draco-flowfile:/opt/nifi/nifi-current/flowfile_repository
+      - draco-provenance:/opt/nifi/nifi-current/provenance_repository
+      - draco-state:/opt/nifi/nifi-current/state
+      - draco-logs:/opt/nifi/nifi-current/logs
+    networks:
+      - fiware-net
+
+
+  # ============================================================
+  # GRAFANA
+  # Dashboard
+  # ============================================================
+  grafana:
+    image: grafana/grafana@sha256:b28bae15e219c998fb0e0424ed724930cc61b1f61fb404d47c862f9a23f9e572
+    restart: "no"
+    environment:
+      GF_SECURITY_ADMIN_PASSWORD: ${IOT_GRAFANA_SENHA:?Execute bash executar.sh configurar}
+
+    ports:
+      - "127.0.0.1:${IOT_PORTA_GRAFANA:-53101}:3000"
+
+    volumes:
+      - grafana-data:/var/lib/grafana
+
+    depends_on:
+      - postgres
+
+    networks:
+      - fiware-net
+  context-server:
+    image: nginx:alpine
+    restart: "no"
+    volumes:
+      - ./contextos:/usr/share/nginx/html:ro
+    networks:
+      - fiware-net
+
+  iot-agent:
+    image: fiware/iotagent-json@sha256:eb848ce8f469b829efbc2e1cde0c87fb2ca149fd80547b485ae8975c34af0d77
+    hostname: iot-agent
+    restart: "no"
+    depends_on:
+      - mongo-db
+      - orion-ld
+      - context-server
+    ports:
+      - "127.0.0.1:${IOT_PORTA_IOT_AGENT:-44041}:4041"
+      - "127.0.0.1:${IOT_PORTA_INGESTAO:-57896}:7896"
+    environment:
+      IOTA_CB_HOST: orion-ld
+      IOTA_CB_PORT: "1026"
+      IOTA_CB_NGSI_VERSION: ld
+      IOTA_NORTH_PORT: "4041"
+      IOTA_HTTP_PORT: "7896"
+      IOTA_REGISTRY_TYPE: mongodb
+      IOTA_MONGO_URI: mongodb://mongo-db:27017/iotagentjson
+      IOTA_PROVIDER_URL: http://iot-agent:4041
+      IOTA_JSON_LD_CONTEXT: http://context-server/contexto.jsonld
+      IOTA_AUTOCAST: "true"
+      IOTA_LOG_LEVEL: INFO
+      IOTA_MQTT_DISABLED: "true"
+      IOTA_AMQP_DISABLED: "true"
+      IOTA_DEFAULT_TRANSPORT: HTTP
+    networks:
+      - fiware-net
+
+volumes:
+  mongo-data:
+  pgdata:
+  grafana-data:
+
+  draco-conf:
+  draco-content:
+  draco-database:
+  draco-flowfile:
+  draco-provenance:
+  draco-state:
+  draco-logs:
+
+
+networks:
+
+  fiware-net:
+    driver: bridge

@@ -1,0 +1,9 @@
+{
+  "@context": [
+    "https://uri.etsi.org/ngsi-ld/v1/ngsi-ld-core-context.jsonld",
+    {
+      "Refrigerador": "https://example.org/iot/Refrigerador",
+      "temperature": "https://example.org/iot/temperature"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+services:
+  iot-agent:
+    ports: !override
+      - "127.0.0.1:${IOT_PORTA_INGESTAO:-57896}:7896"
+  grafana:
+    ports: !override
+      - "127.0.0.1:${IOT_PORTA_GRAFANA:-53101}:3000"
+  gateway-ubs:
+    ports: !override
+      - "127.0.0.1:${IOT_PORTA_GATEWAY:-53102}:8080"

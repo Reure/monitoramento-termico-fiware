@@ -1,0 +1,49 @@
+map $http_authorization $ubs_authorized {
+    default 0;
+    "~^Bearer ${IOT_TOKEN_GATEWAY}$" 1;
+}
+
+map $uri $tipo_entidade {
+    default "";
+    ~^/api/ubs$ UBS;
+    ~^/api/vaccine-stocks$ VaccineStock;
+    ~^/api/refrigeradores$ Refrigerador;
+}
+
+server {
+    listen 8080;
+    resolver 127.0.0.11 valid=10s ipv6=off;
+    access_log off;
+
+    location ~ ^/api/(ubs|vaccine-stocks|refrigeradores)$ {
+        add_header Cache-Control "no-store" always;
+        if ($ubs_authorized = 0) {
+            add_header WWW-Authenticate 'Bearer realm="ubs"' always;
+            add_header Cache-Control "no-store" always;
+            return 401;
+        }
+        if ($request_method != GET) {
+            return 405;
+        }
+
+        # Para a consulta fixa, o Orion-LD retorna 404 antes de existir o tenant.
+        proxy_intercept_errors on;
+        error_page 404 = @consulta_vazia;
+        proxy_pass_request_headers off;
+        proxy_pass_request_body off;
+        proxy_set_header Content-Length "";
+        proxy_set_header NGSILD-Tenant monitoramento;
+        proxy_set_header Accept application/ld+json;
+        set $broker orion-ld:1026;
+        proxy_pass http://$broker/ngsi-ld/v1/entities?type=https%3A%2F%2Fexample.org%2Fiot%2F$tipo_entidade&limit=100;
+    }
+    location / {
+        return 404;
+    }
+
+    location @consulta_vazia {
+        default_type application/ld+json;
+        add_header Cache-Control "no-store" always;
+        return 200 '[]';
+    }
+}

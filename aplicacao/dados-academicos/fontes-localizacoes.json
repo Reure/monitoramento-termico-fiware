@@ -1,0 +1,282 @@
+[
+  {
+    "id": "UBS_ALECRIM",
+    "nome": "UBS Alecrim",
+    "nomeAnterior": "UBS Alecrim",
+    "coordinates": [
+      -35.2151367,
+      -5.7938763
+    ],
+    "fonte": "https://vacina.natal.rn.gov.br/pages/locais",
+    "linkLocalizacao": "https://goo.gl/maps/wadnU2U7f71WwyHS6",
+    "destinoPublicado": "https://www.google.com.br/maps/place/R.+Fonseca+e+Silva,+1129+-+Alecrim,+Natal+-+RN,+59612-000/@-5.793871,-35.2173254,1150m/data=!3m2!1e3!4b1!4m5!3m4!1s0x7b3aaa78150078d:0x76ac00acea71dcca!8m2!3d-5.7938763!4d-35.2151367",
+    "consultadoEm": "2026-12-07",
+    "precisao": "Referência cartográfica publicada pela Prefeitura; alguns links apontam para endereço ou rua, sem certificação topográfica."
+  },
+  {
+    "id": "UBS_CANDELARIA",
+    "nome": "UBS Candelária",
+    "nomeAnterior": "UBS Candelária",
+    "coordinates": [
+      -35.2211954,
+      -5.8358177
+    ],
+    "fonte": "https://vacina.natal.rn.gov.br/pages/locais",
+    "linkLocalizacao": "https://goo.gl/maps/ShNAsS6aztU8zkU2A",
+    "destinoPublicado": "https://www.google.com/maps/place/UBS+de+Candel%C3%A1ria+-+Unidade+B%C3%A1sica+de+Sa%C3%BAde/@-5.8361894,-35.2205857,288m/data=!3m1!1e3!4m5!3m4!1s0x7b2557eb32c1f91:0xf0828c729dd6b834!8m2!3d-5.8358177!4d-35.2211954",
+    "consultadoEm": "2026-12-07",
+    "precisao": "Referência cartográfica publicada pela Prefeitura; alguns links apontam para endereço ou rua, sem certificação topográfica."
+  },
+  {
+    "id": "UBS_SATELITE",
+    "nome": "UBS Satélite",
+    "nomeAnterior": "UBS Satélite",
+    "coordinates": [
+      -35.223846,
+      -5.8687086
+    ],
+    "fonte": "https://vacina.natal.rn.gov.br/pages/locais",
+    "linkLocalizacao": "https://goo.gl/maps/i1hV99UrZUFH19z19",
+    "destinoPublicado": "https://www.google.com/maps/place/R.+das+Carna%C3%BAbas,+2+-+Pitimb%C3%BA,+Natal+-+RN,+59067-640/@-5.8687033,-35.2264209,17z/data=!3m1!4b1!4m6!3m5!1s0x7b255fb100a75d3:0x6e6ab8a0a4059a05!8m2!3d-5.8687086!4d-35.223846!16s%2Fg%2F11tsjtyfps",
+    "consultadoEm": "2026-12-07",
+    "precisao": "Referência cartográfica publicada pela Prefeitura; alguns links apontam para endereço ou rua, sem certificação topográfica."
+  },
+  {
+    "id": "UBS_ROSANGELA_LIMA",
+    "nome": "UBS Rosângela Lima",
+    "nomeAnterior": "UBS Rosângela Lima",
+    "coordinates": [
+      -35.2535829,
+      -5.8584019
+    ],
+    "fonte": "https://vacina.natal.rn.gov.br/pages/locais",
+    "linkLocalizacao": "https://goo.gl/maps/wSHPcitFXcrro49Y8",
+    "destinoPublicado": "https://www.google.com/maps/place/R.+Santa+Beatriz,+11+-+Planalto,+Natal+-+RN,+59073-246/@-5.8583966,-35.2561578,17z/data=!3m1!4b1!4m6!3m5!1s0x7b255cbe0e6e319:0xbec74c8a0831d1a5!8m2!3d-5.8584019!4d-35.2535829!16s%2Fg%2F11c4h7rdvy",
+    "consultadoEm": "2026-12-07",
+    "precisao": "Referência cartográfica publicada pela Prefeitura; alguns links apontam para endereço ou rua, sem certificação topográfica."
+  },
+  {
+    "id": "UBS_NOVA_DESCOBERTA",
+    "nome": "UBS Nova Descoberta",
+    "nomeAnterior": "UBS Nova Descoberta",
+    "coordinates": [
+      -35.2036225,
+      -5.8255675
+    ],
+    "fonte": "https://vacina.natal.rn.gov.br/pages/locais",
+    "linkLocalizacao": "https://goo.gl/maps/tHvP2ty976VQgxDq5",
+    "destinoPublicado": "https://www.google.com.br/maps/place/UBS+Nova+Descoberta/@-5.825395,-35.2035213,144m/data=!3m1!1e3!4m5!3m4!1s0x7b2ff927eeeb1fd:0x92eaaa9966ecf91!8m2!3d-5.8255675!4d-35.2036225",
+    "consultadoEm": "2026-12-07",
+    "precisao": "Referência cartográfica publicada pela Prefeitura; alguns links apontam para endereço ou rua, sem certificação topográfica."
+  },
+  {
+    "id": "UBS_PIRANGI",
+    "nome": "UBS Pirangi",
+    "nomeAnterior": "UBS Pirangi",
+    "coordinates": [
+      -35.2079402,
+      -5.8702355
+    ],
+    "fonte": "https://vacina.natal.rn.gov.br/pages/locais",
+    "linkLocalizacao": "https://goo.gl/maps/69ZKXEJcfvCE59iJ9",
+    "destinoPublicado": "https://www.google.com/maps/place/Centro+de+Sa%C3%BAde+do+Pirangi/@-5.8725301,-35.2100717,18z/data=!4m7!3m6!1s0x7b2ff5115861047:0x4c83443407c812ae!8m2!3d-5.8702355!4d-35.2079402!15sCjNBdi4gU8OjbyBNaWd1ZWwgZG9zIENhcmliZXMsIDQ2NTAsIENvbmp1bnRvIFBpcmFuZ2mSARVwdWJsaWNfbWVkaWNhbF9jZW50ZXLgAQA!16s%2Fg%2F11c529qpl8",
+    "consultadoEm": "2026-12-07",
+    "precisao": "Referência cartográfica publicada pela Prefeitura; alguns links apontam para endereço ou rua, sem certificação topográfica."
+  },
+  {
+    "id": "UBS_JIQUI",
+    "nome": "UBS Jiqui",
+    "nomeAnterior": "UBS Jiqui",
+    "coordinates": [
+      -35.2086857,
+      -5.8653621
+    ],
+    "fonte": "https://vacina.natal.rn.gov.br/pages/locais",
+    "linkLocalizacao": "https://goo.gl/maps/HNW93cK84HEpwivKA",
+    "destinoPublicado": "https://www.google.com.br/maps/place/Centro+de+Sa%C3%BAde+do+Jiqui/@-5.8653377,-35.2085836,72m/data=!3m1!1e3!4m5!3m4!1s0x7b2ff5a30103609:0x57a452b3b7ec4d3b!8m2!3d-5.8653621!4d-35.2086857",
+    "consultadoEm": "2026-12-07",
+    "precisao": "Referência cartográfica publicada pela Prefeitura; alguns links apontam para endereço ou rua, sem certificação topográfica."
+  },
+  {
+    "id": "UBS_PITIMBU",
+    "nome": "UBS Pitimbu",
+    "nomeAnterior": "UBS Pitimbu",
+    "coordinates": [
+      -35.2418483,
+      -5.8582199
+    ],
+    "fonte": "https://vacina.natal.rn.gov.br/pages/locais",
+    "linkLocalizacao": "https://goo.gl/maps/J7ahmWAw3afWn7nx9",
+    "destinoPublicado": "https://www.google.com.br/maps/place/UBS+Pitimbu+Dr.+Abelardo+Calafange/@-5.8582199,-35.2418483,1150m/data=!3m2!1e3!4b1!4m5!3m4!1s0x7b3aa4c057a18dd:0x478b6f8b18b6a347!8m2!3d-5.8582199!4d-35.2418483",
+    "consultadoEm": "2026-12-07",
+    "precisao": "Referência cartográfica publicada pela Prefeitura; alguns links apontam para endereço ou rua, sem certificação topográfica."
+  },
+  {
+    "id": "UBS_MIRASSOL",
+    "nome": "UBS Mirassol",
+    "nomeAnterior": "UBS Mirassol",
+    "coordinates": [
+      -35.2041978,
+      -5.8429794
+    ],
+    "fonte": "https://vacina.natal.rn.gov.br/pages/locais",
+    "linkLocalizacao": "https://goo.gl/maps/jZJwfBDDR2nczXU37",
+    "destinoPublicado": "https://www.google.com/maps/place/R.+das+Orqu%C3%ADdeas,+779+-+Capim+Macio,+Natal+-+RN,+59078-170/@-5.8429741,-35.2067727,17z/data=!3m1!4b1!4m5!3m4!1s0x7b2ff79d3100087:0x72d11ec47cc46692!8m2!3d-5.8429794!4d-35.2041978",
+    "consultadoEm": "2026-12-07",
+    "precisao": "Referência cartográfica publicada pela Prefeitura; alguns links apontam para endereço ou rua, sem certificação topográfica."
+  },
+  {
+    "id": "UBS_BELA_VISTA",
+    "nome": "UBS Bela Vista",
+    "nomeAnterior": "UBS Bela Vista",
+    "coordinates": [
+      -35.2613061,
+      -5.7702525
+    ],
+    "fonte": "https://vacina.natal.rn.gov.br/pages/locais",
+    "linkLocalizacao": "https://goo.gl/maps/zAKFg4gJ2NRTTGYq7",
+    "destinoPublicado": "https://www.google.com/maps/place/Unidade+B%C3%A1sica+De+Sa%C3%BAde+Bela+Vista/@-5.7702525,-35.2634948,17z/data=!3m1!4b1!4m6!3m5!1s0x7b3ab01817999e1:0x24acfbe88cd6cbee!8m2!3d-5.7702525!4d-35.2613061!16s%2Fg%2F11cms_p3l3",
+    "consultadoEm": "2026-12-07",
+    "precisao": "Referência cartográfica publicada pela Prefeitura; alguns links apontam para endereço ou rua, sem certificação topográfica."
+  },
+  {
+    "id": "UBS_NOVA_ALIANCA",
+    "nome": "UBS Nova Aliança",
+    "nomeAnterior": "UBS Nova Aliança",
+    "coordinates": [
+      -35.2705846,
+      -5.7488222
+    ],
+    "fonte": "https://vacina.natal.rn.gov.br/pages/locais",
+    "linkLocalizacao": "https://goo.gl/maps/znWXj8qG2hdxhhTL9",
+    "destinoPublicado": "https://www.google.com/maps/place/Rua+Nova+Granada+-+Nossa+Sra.+da+Apresenta%C3%A7%C3%A3o,+Natal+-+RN,+59115-490/@-5.7488169,-35.2731595,17z/data=!3m1!4b1!4m6!3m5!1s0x7b3abb817e2dae1:0x8964e84f897c39fe!8m2!3d-5.7488222!4d-35.2705846!16s%2Fg%2F1ymx12d51",
+    "consultadoEm": "2026-12-07",
+    "precisao": "Referência cartográfica publicada pela Prefeitura; alguns links apontam para endereço ou rua, sem certificação topográfica."
+  },
+  {
+    "id": "UBS_PEDRA_DO_SINO",
+    "nome": "UBS Pedra do Sino",
+    "nomeAnterior": "UBS Pedra do Sino",
+    "coordinates": [
+      -35.2499225,
+      -5.7526727
+    ],
+    "fonte": "https://vacina.natal.rn.gov.br/pages/locais",
+    "linkLocalizacao": "https://goo.gl/maps/U5nV82VEWmAnoqLv6",
+    "destinoPublicado": "https://www.google.com/maps/place/Unidade+b%C3%A1sica+de+sa%C3%BAde+Pedra+do+sino/@-5.7528938,-35.2519376,17z/data=!4m7!3m6!1s0x7b3ab0fe47d81df:0xe89ececb7d1ed5bf!8m2!3d-5.7526727!4d-35.2499225!15sChFVU0YgUGVkcmEgZG8gU2lubyIDiAEBkgEXY29tbXVuaXR5X2hlYWx0aF9jZW50ZXLgAQA!16s%2Fg%2F11h72dvc40",
+    "consultadoEm": "2026-12-07",
+    "precisao": "Referência cartográfica publicada pela Prefeitura; alguns links apontam para endereço ou rua, sem certificação topográfica."
+  },
+  {
+    "id": "UBS_JARDIM_PROGRESSO",
+    "nome": "UBS Jardim Progresso",
+    "nomeAnterior": "UBS Jardim Progresso",
+    "coordinates": [
+      -35.280109,
+      -5.732611
+    ],
+    "fonte": "https://vacina.natal.rn.gov.br/pages/locais",
+    "linkLocalizacao": "https://goo.gl/maps/BdaL13YimLekp7is6",
+    "destinoPublicado": "https://www.google.com/maps/place/UBS+JARDIM+PROGRESSO/@-5.732611,-35.2822977,17z/data=!3m1!4b1!4m5!3m4!1s0x7b3abf9261ab5ef:0x868692124fdd6f6b!8m2!3d-5.732611!4d-35.280109",
+    "consultadoEm": "2026-12-07",
+    "precisao": "Referência cartográfica publicada pela Prefeitura; alguns links apontam para endereço ou rua, sem certificação topográfica."
+  },
+  {
+    "id": "UBS_PAJUCARA",
+    "nome": "UBS Pajuçara",
+    "nomeAnterior": "UBS Pajuçara",
+    "coordinates": [
+      -35.2471168,
+      -5.7289657
+    ],
+    "fonte": "https://vacina.natal.rn.gov.br/pages/locais",
+    "linkLocalizacao": "https://goo.gl/maps/CShr4Z8RX9SovKYRA",
+    "destinoPublicado": "https://www.google.com/maps/place/Rua+Maraca%C3%AD+-+Paju%C3%A7ara,+Natal+-+RN,+59131-190/@-5.7289604,-35.2496917,17z/data=!3m1!4b1!4m6!3m5!1s0x7b3a988837192f5:0x43ab75b2ddca9c2a!8m2!3d-5.7289657!4d-35.2471168!16s%2Fg%2F1ymsmjjm7",
+    "consultadoEm": "2026-12-07",
+    "precisao": "Referência cartográfica publicada pela Prefeitura; alguns links apontam para endereço ou rua, sem certificação topográfica."
+  },
+  {
+    "id": "UBS_NOVA_NATAL",
+    "nome": "UBS Nova Natal",
+    "nomeAnterior": "UBS Nova Natal",
+    "coordinates": [
+      -35.260788,
+      -5.730115
+    ],
+    "fonte": "https://vacina.natal.rn.gov.br/pages/locais",
+    "linkLocalizacao": "https://goo.gl/maps/gN1CX84UtofyUTgMA",
+    "destinoPublicado": "https://www.google.com/maps/place/USF+NOVA+NATAL/@-5.730115,-35.2698002,16z/data=!4m7!3m6!1s0x7b3a97fdcdd6d41:0xdcb8730057c7bc31!8m2!3d-5.730115!4d-35.260788!15sCi1SdWEgZG8gUGFzdG9yaWwsIHMvbiwgTm92YSBOYXRhbCAtIExhZ29hIEF6dWySARVwdWJsaWNfbWVkaWNhbF9jZW50ZXLgAQA!16s%2Fg%2F11cjkqm8ng",
+    "consultadoEm": "2026-12-07",
+    "precisao": "Referência cartográfica publicada pela Prefeitura; alguns links apontam para endereço ou rua, sem certificação topográfica."
+  },
+  {
+    "id": "UBS_BAIRRO_NORDESTE",
+    "nome": "UBS Bairro Nordeste",
+    "nomeAnterior": "UBS Bairro Nordeste",
+    "coordinates": [
+      -35.242265,
+      -5.7966761
+    ],
+    "fonte": "https://vacina.natal.rn.gov.br/pages/locais",
+    "linkLocalizacao": "https://goo.gl/maps/MaT55rt81S7pNiNw6",
+    "destinoPublicado": "https://www.google.com.br/maps/place/Unidade+de+Sa%C3%BAde+da+Fam%C3%ADlia+Bairro+Nordeste/@-5.7967647,-35.2421616,17z/data=!4m5!3m4!1s0x7b3aac932a1e315:0xa3fe7a4d240c36de!8m2!3d-5.7966761!4d-35.242265",
+    "consultadoEm": "2026-12-07",
+    "precisao": "Referência cartográfica publicada pela Prefeitura; alguns links apontam para endereço ou rua, sem certificação topográfica."
+  },
+  {
+    "id": "UBS_CAPIM_MACIO",
+    "nome": "USF Ponta Negra",
+    "nomeAnterior": "UBS Capim Macio",
+    "coordinates": [
+      -35.1725994,
+      -5.8843777
+    ],
+    "fonte": "https://vacina.natal.rn.gov.br/pages/locais",
+    "linkLocalizacao": "https://goo.gl/maps/jr12wWaqdWupq8V48",
+    "destinoPublicado": "https://www.google.com.br/maps/place/Centro+de+Sa%C3%BAde+Ponta+Negra/@-5.8844451,-35.1724997,72m/data=!3m1!1e3!4m5!3m4!1s0x7b2f8d640e9e05b:0x58244d214617b7a8!8m2!3d-5.8843777!4d-35.1725994",
+    "consultadoEm": "2026-12-07",
+    "precisao": "Referência cartográfica publicada pela Prefeitura; alguns links apontam para endereço ou rua, sem certificação topográfica."
+  },
+  {
+    "id": "UBS_LAGOA_NOVA",
+    "nome": "UBS Esperança",
+    "nomeAnterior": "UBS Lagoa Nova",
+    "coordinates": [
+      -35.2356322,
+      -5.8259642
+    ],
+    "fonte": "https://vacina.natal.rn.gov.br/pages/locais",
+    "linkLocalizacao": "https://goo.gl/maps/w2G3PGVm9ktsm2ok7",
+    "destinoPublicado": "https://www.google.com/maps/place/Av.+Pernambuco,+214+-+Cidade+da+Esperan%C3%A7a,+Natal+-+RN,+59070-300/@-5.8259589,-35.2382071,17z/data=!3m1!4b1!4m5!3m4!1s0x7b2556cbb372577:0xf7c87afedd94e17!8m2!3d-5.8259642!4d-35.2356322",
+    "consultadoEm": "2026-12-07",
+    "precisao": "Referência cartográfica publicada pela Prefeitura; alguns links apontam para endereço ou rua, sem certificação topográfica."
+  },
+  {
+    "id": "UBS_TIROL",
+    "nome": "UBS São João",
+    "nomeAnterior": "UBS Tirol",
+    "coordinates": [
+      -35.2038507,
+      -5.801434
+    ],
+    "fonte": "https://vacina.natal.rn.gov.br/pages/locais",
+    "linkLocalizacao": "https://goo.gl/maps/LqumUBNqEgL8UvMi8",
+    "destinoPublicado": "https://www.google.com.br/maps/place/UBS+S%C3%A3o+Jo%C3%A3o/@-5.8014251,-35.2038753,1150m/data=!3m2!1e3!4b1!4m5!3m4!1s0x7b2fffb8847b887:0x1af4f3de5f591451!8m2!3d-5.801434!4d-35.2038507",
+    "consultadoEm": "2026-12-07",
+    "precisao": "Referência cartográfica publicada pela Prefeitura; alguns links apontam para endereço ou rua, sem certificação topográfica."
+  },
+  {
+    "id": "UBS_CIDADE_NOVA",
+    "nome": "UBS Cidade Nova",
+    "nomeAnterior": "UBS Cidade Nova",
+    "coordinates": [
+      -35.2445766,
+      -5.8345655
+    ],
+    "fonte": "https://vacina.natal.rn.gov.br/pages/locais",
+    "linkLocalizacao": "https://goo.gl/maps/Nfi3kcgHhe777xv39",
+    "destinoPublicado": "https://www.google.com/maps/place/R.+Laranjal,+483+-+Cidade+Nova,+Natal+-+RN,+59072-570/@-5.8345602,-35.2471515,17z/data=!3m1!4b1!4m6!3m5!1s0x7b2550922603171:0xf624432928ddcec7!8m2!3d-5.8345655!4d-35.2445766!16s%2Fg%2F11swr9swt0",
+    "consultadoEm": "2026-12-07",
+    "precisao": "Referência cartográfica publicada pela Prefeitura; alguns links apontam para endereço ou rua, sem certificação topográfica."
+  }
+]

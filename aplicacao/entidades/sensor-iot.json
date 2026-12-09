@@ -1,0 +1,24 @@
+{
+  "devices": [
+    {
+      "device_id": "sensor-ref-001-http",
+      "apikey": "",
+      "entity_name": "urn:ngsi-ld:Refrigerador:REF_001",
+      "entity_type": "https://example.org/iot/Refrigerador",
+      "transport": "HTTP",
+      "attributes": [
+        {
+          "object_id": "t",
+          "name": "temperature",
+          "type": "Property",
+          "metadata": {
+            "unitCode": {
+              "type": "Text",
+              "value": "CEL"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

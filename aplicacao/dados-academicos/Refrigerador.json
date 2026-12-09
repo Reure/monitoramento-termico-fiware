@@ -1,0 +1,102 @@
+[
+  {
+    "id": "REF_001",
+    "type": "Refrigerador",
+    "ubsId": "UBS_ALECRIM",
+    "sensor": "SENSOR_001",
+    "temperatura": 4.5,
+    "umidade": 48,
+    "status": "normal",
+    "dadosSimulados": true
+  },
+  {
+    "id": "REF_002",
+    "type": "Refrigerador",
+    "ubsId": "UBS_ALECRIM",
+    "sensor": "SENSOR_002",
+    "temperatura": 5.2,
+    "umidade": 50,
+    "status": "normal",
+    "dadosSimulados": true
+  },
+  {
+    "id": "REF_003",
+    "type": "Refrigerador",
+    "ubsId": "UBS_TIROL",
+    "sensor": "SENSOR_003",
+    "temperatura": 7.4,
+    "umidade": 51,
+    "status": "atencao",
+    "dadosSimulados": true
+  },
+  {
+    "id": "REF_004",
+    "type": "Refrigerador",
+    "ubsId": "UBS_TIROL",
+    "sensor": "SENSOR_004",
+    "temperatura": 4.1,
+    "umidade": 46,
+    "status": "normal",
+    "dadosSimulados": true
+  },
+  {
+    "id": "REF_005",
+    "type": "Refrigerador",
+    "ubsId": "UBS_CIDADE_NOVA",
+    "sensor": "SENSOR_005",
+    "temperatura": 8.6,
+    "umidade": 52,
+    "status": "critico",
+    "dadosSimulados": true
+  },
+  {
+    "id": "REF_006",
+    "type": "Refrigerador",
+    "ubsId": "UBS_CIDADE_NOVA",
+    "sensor": "SENSOR_006",
+    "temperatura": 5.0,
+    "umidade": 49,
+    "status": "normal",
+    "dadosSimulados": true
+  },
+  {
+    "id": "REF_007",
+    "type": "Refrigerador",
+    "ubsId": "UBS_PAJUCARA",
+    "sensor": "SENSOR_007",
+    "temperatura": 2.5,
+    "umidade": 47,
+    "status": "atencao",
+    "dadosSimulados": true
+  },
+  {
+    "id": "REF_008",
+    "type": "Refrigerador",
+    "ubsId": "UBS_PAJUCARA",
+    "sensor": "SENSOR_008",
+    "temperatura": 3.8,
+    "umidade": 45,
+    "status": "normal",
+    "dadosSimulados": true
+  },
+  {
+    "id": "REF_009",
+    "type": "Refrigerador",
+    "ubsId": "UBS_LAGOA_NOVA",
+    "sensor": "SENSOR_009",
+    "temperatura": 6.2,
+    "umidade": 53,
+    "status": "normal",
+    "dadosSimulados": true
+  },
+  {
+    "id": "REF_010",
+    "type": "Refrigerador",
+    "ubsId": "UBS_LAGOA_NOVA",
+    "sensor": "SENSOR_010",
+    "temperatura": 9.1,
+    "umidade": 55,
+    "status": "critico",
+    "dadosSimulados": true
+  }
+]
